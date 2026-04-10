@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Vroommandu - Premium Car Rental Service in Nepal
 
 Vroommandu is a high-end car rental platform designed specifically for the Kathmandu valley, offering a seamless and luxury vehicle rental experience integrated with AI-driven features.
@@ -61,3 +62,7 @@ mvn spring-boot:run
 
 ---
 *Vroommandu - Elevate Your Journey.*
+=======
+# Vroommandu
+Modern Nepali Car Rental web
+>>>>>>> 39883db33ce5f91b86c78d340d90f3dd0e27eda0
