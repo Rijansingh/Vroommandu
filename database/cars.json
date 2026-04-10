@@ -1,0 +1,212 @@
+[
+  {
+    "id": 1,
+    "brand": "Suzuki",
+    "model": "Swift",
+    "type": "Hatchback",
+    "seatingCapacity": 5,
+    "fuelType": "Petrol",
+    "transmission": "Manual",
+    "pricePerDay": 3500,
+    "idealUser": ["Budget", "Students"],
+    "description": "Experience the agility of the Suzuki Swift, a compact yet spirited hatchback engineered for the bustling streets of Kathmandu. With its exceptional fuel efficiency and responsive handling, it stands as the premier choice for budget-conscious travelers and students seeking a reliable urban companion.",
+    "availability": "Available",
+    "provider": "Himalayan Drives",
+    "availableServices": ["Self-Drive", "Chauffeur"],
+    "location": { "lat": 27.7172, "lng": 85.3240, "name": "Thamel, Kathmandu" },
+    "images": {
+      "front": "https://images.unsplash.com/photo-1590362891991-f776e747a588?q=80&w=1000&auto=format&fit=crop",
+      "side": "https://images.unsplash.com/photo-1567808291548-fc3ee04dbac0?q=80&w=1000&auto=format&fit=crop",
+      "interior": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=1000&auto=format&fit=crop"
+    }
+  },
+  {
+    "id": 2,
+    "brand": "Tata",
+    "model": "Nexon",
+    "type": "Compact SUV",
+    "seatingCapacity": 5,
+    "fuelType": "Diesel",
+    "transmission": "Manual",
+    "pricePerDay": 5000,
+    "idealUser": ["Budget", "Students"],
+    "description": "The Tata Nexon redefines the compact SUV segment with its 5-star safety rating and bold architectural design. Perfectly suited for both daily city commutes and weekend excursions to Bhaktapur, it offers a robust build and a sophisticated cabin that ensures every journey is as secure as it is stylish.",
+    "availability": "Available",
+    "provider": "Vajra Fleet",
+    "availableServices": ["Self-Drive", "Chauffeur"],
+    "location": { "lat": 27.6710, "lng": 85.3213, "name": "Patan, Lalitpur" },
+    "images": {
+      "front": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?q=80&w=1000&auto=format&fit=crop",
+      "side": "https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?q=80&w=1000&auto=format&fit=crop",
+      "interior": "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?q=80&w=1000&auto=format&fit=crop"
+    }
+  },
+  {
+    "id": 3,
+    "brand": "Honda",
+    "model": "City",
+    "type": "Sedan",
+    "seatingCapacity": 5,
+    "fuelType": "Petrol",
+    "transmission": "Manual",
+    "pricePerDay": 5000,
+    "idealUser": ["City", "Family"],
+    "description": "Indulge in the refined elegance of the Honda City, a sedan that combines premium comfort with a remarkably smooth driving experience. Its spacious interior and advanced ergonomics make it the quintessential choice for family city tours, executive meetings, and seamless airport transfers in the heart of the capital.",
+    "availability": "Available",
+    "provider": "Zenith Car Rentals",
+    "availableServices": ["Chauffeur"],
+    "location": { "lat": 27.7000, "lng": 85.3333, "name": "Baneshwor, Kathmandu" },
+    "images": {
+      "front": "https://images.unsplash.com/photo-1594502184342-2e12f877aa73?q=80&w=1000&auto=format&fit=crop",
+      "side": "https://images.unsplash.com/photo-1580273916550-e323be2ae537?q=80&w=1000&auto=format&fit=crop",
+      "interior": "https://images.unsplash.com/photo-1511919884226-fd3cad34687c?q=80&w=1000&auto=format&fit=crop"
+    }
+  },
+  {
+    "id": 4,
+    "brand": "Toyota",
+    "model": "Corolla",
+    "type": "Sedan",
+    "seatingCapacity": 5,
+    "fuelType": "Petrol",
+    "transmission": "Automatic",
+    "pricePerDay": 5500,
+    "idealUser": ["City", "Family"],
+    "description": "Step into the Toyota Corolla, the world's most trusted sedan known for its unparalleled reliability and timeless sophistication. Whether you are navigating business appointments or enjoying a quiet family dinner, its automatic transmission and whisper-quiet cabin provide a standard of luxury that is second to none.",
+    "availability": "Booked",
+    "provider": "Durbar Car Services",
+    "availableServices": ["Self-Drive", "Chauffeur"],
+    "location": { "lat": 27.7052, "lng": 85.3284, "name": "Lainchaur, Kathmandu" },
+    "images": {
+      "front": "https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?q=80&w=1000&auto=format&fit=crop",
+      "side": "https://images.unsplash.com/photo-1502877338535-766e1452684a?q=80&w=1000&auto=format&fit=crop",
+      "interior": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=1000&auto=format&fit=crop"
+    }
+  },
+  {
+    "id": 5,
+    "brand": "Hyundai",
+    "model": "Creta",
+    "type": "Compact SUV",
+    "seatingCapacity": 5,
+    "fuelType": "Diesel",
+    "transmission": "Manual",
+    "pricePerDay": 6000,
+    "idealUser": ["City", "Family"],
+    "description": "The Hyundai Creta strikes an impeccable balance between urban maneuverability and rugged capability. Its high ground clearance and powerful diesel engine make it ideal for navigating both the dynamic traffic of Kathmandu and the scenic, winding roads on the city's outskirts, offering comfort without compromise.",
+    "availability": "Available",
+    "provider": "Himalayan Drives",
+    "availableServices": ["Self-Drive", "Chauffeur"],
+    "location": { "lat": 27.6915, "lng": 85.3420, "name": "Koteshwor, Kathmandu" },
+    "images": {
+      "front": "https://images.unsplash.com/photo-1583121274602-3e2820c69888?q=80&w=1000&auto=format&fit=crop",
+      "side": "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?q=80&w=1000&auto=format&fit=crop",
+      "interior": "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?q=80&w=1000&auto=format&fit=crop"
+    }
+  },
+  {
+    "id": 6,
+    "brand": "Kia",
+    "model": "Seltos",
+    "type": "SUV",
+    "seatingCapacity": 5,
+    "fuelType": "Diesel",
+    "transmission": "Manual",
+    "pricePerDay": 6500,
+    "idealUser": ["Family", "Long Trips"],
+    "description": "Embrace the future of travel with the Kia Seltos, a contemporary SUV featuring cutting-edge technology and a bold, athletic stance. Its spacious, tech-laden interior is specifically designed for long-distance comfort, making it the perfect vessel for family expeditions to Pokhara or the jungles of Chitwan.",
+    "availability": "Available",
+    "provider": "Vajra Fleet",
+    "availableServices": ["Chauffeur"],
+    "location": { "lat": 27.7230, "lng": 85.3150, "name": "Lazimpat, Kathmandu" },
+    "images": {
+      "front": "https://images.unsplash.com/photo-1631835313110-6460339b9802?q=80&w=1000&auto=format&fit=crop",
+      "side": "https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?q=80&w=1000&auto=format&fit=crop",
+      "interior": "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?q=80&w=1000&auto=format&fit=crop"
+    }
+  },
+  {
+    "id": 7,
+    "brand": "Jeep",
+    "model": "Compass",
+    "type": "SUV",
+    "seatingCapacity": 5,
+    "fuelType": "Diesel",
+    "transmission": "Automatic",
+    "pricePerDay": 8000,
+    "idealUser": ["Tourists"],
+    "description": "The Jeep Compass is where rugged off-road heritage meets metropolitan refinement. Designed for the discerning traveler, it offers a sophisticated all-wheel-drive system and a luxurious interior, providing the confidence and style needed to explore the diverse and challenging landscapes of Nepal.",
+    "availability": "Available",
+    "provider": "Zenith Car Rentals",
+    "availableServices": ["Self-Drive", "Chauffeur"],
+    "location": { "lat": 27.6800, "lng": 85.3100, "name": "Jawalakhel, Lalitpur" },
+    "images": {
+      "front": "https://images.unsplash.com/photo-1611016186353-9af58c69a533?q=80&w=1000&auto=format&fit=crop",
+      "side": "https://images.unsplash.com/photo-1567808291548-fc3ee04dbac0?q=80&w=1000&auto=format&fit=crop",
+      "interior": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=1000&auto=format&fit=crop"
+    }
+  },
+  {
+    "id": 8,
+    "brand": "Mahindra",
+    "model": "Thar",
+    "type": "Off-Road SUV",
+    "seatingCapacity": 4,
+    "fuelType": "Diesel",
+    "transmission": "Manual",
+    "pricePerDay": 9000,
+    "idealUser": ["Adventure"],
+    "description": "Unleash your adventurous spirit with the Mahindra Thar, the ultimate 4x4 beast built to conquer Nepal's most formidable terrains. From the high-altitude deserts of Mustang to the rugged trails of Manang, its iconic design and heavy-duty performance ensure you can go anywhere and do anything.",
+    "availability": "Available",
+    "provider": "Durbar Car Services",
+    "availableServices": ["Self-Drive"],
+    "location": { "lat": 27.7120, "lng": 85.3000, "name": "Swayambhu, Kathmandu" },
+    "images": {
+      "front": "https://images.unsplash.com/photo-1669062094315-3d09f572c0ec?q=80&w=1000&auto=format&fit=crop",
+      "side": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?q=80&w=1000&auto=format&fit=crop",
+      "interior": "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?q=80&w=1000&auto=format&fit=crop"
+    }
+  },
+  {
+    "id": 9,
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "type": "SUV",
+    "seatingCapacity": 7,
+    "fuelType": "Diesel",
+    "transmission": "Automatic",
+    "pricePerDay": 10000,
+    "idealUser": ["Tourists", "Groups"],
+    "description": "Experience the commanding presence of the Toyota Fortuner, a full-sized SUV that offers immense power, prestige, and seating for seven. It is the definitive choice for large groups and extended tours, providing a comfortable and authoritative way to traverse the varied geography of the Himalayas.",
+    "availability": "Available",
+    "provider": "Himalayan Drives",
+    "availableServices": ["Chauffeur"],
+    "location": { "lat": 27.6750, "lng": 85.3500, "name": "Gwarko, Lalitpur" },
+    "images": {
+      "front": "https://images.unsplash.com/photo-1606611013016-969c19ba27bb?q=80&w=1000&auto=format&fit=crop",
+      "side": "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?q=80&w=1000&auto=format&fit=crop",
+      "interior": "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?q=80&w=1000&auto=format&fit=crop"
+    }
+  },
+  {
+    "id": 10,
+    "brand": "BMW",
+    "model": "X5",
+    "type": "Luxury SUV",
+    "seatingCapacity": 5,
+    "fuelType": "Petrol",
+    "transmission": "Automatic",
+    "pricePerDay": 18000,
+    "idealUser": ["Luxury", "VIP"],
+    "description": "Define your journey with the BMW X5, a masterpiece of German engineering that delivers pure luxury and dynamic performance. Tailored for VIPs and those who demand nothing less than excellence, it offers a world-class driving experience characterized by opulent materials and state-of-the-art innovation.",
+    "availability": "Available",
+    "provider": "Vajra Fleet",
+    "availableServices": ["Self-Drive", "Chauffeur"],
+    "location": { "lat": 27.7149, "lng": 85.3123, "name": "Narayanhiti, Kathmandu" },
+    "images": {
+      "front": "https://images.unsplash.com/photo-1555215695-3004980ad54e?q=80&w=1000&auto=format&fit=crop",
+      "side": "https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?q=80&w=1000&auto=format&fit=crop",
+      "interior": "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?q=80&w=1000&auto=format&fit=crop"
+    }
+  }
+]

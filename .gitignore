@@ -1,0 +1,23 @@
+# Node.js
+node_modules/
+dist/
+build/
+.env
+
+# Java/Maven
+target/
+*.class
+.mvn/
+.classpath
+.project
+.settings/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Misc
+.DS_Store
+*.log
