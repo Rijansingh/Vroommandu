@@ -1,68 +1,77 @@
-<<<<<<< HEAD
-# Vroommandu - Premium Car Rental Service in Nepal
+# Vroommandu
 
-Vroommandu is a high-end car rental platform designed specifically for the Kathmandu valley, offering a seamless and luxury vehicle rental experience integrated with AI-driven features.
+Vroommandu is a React-based car rental web application for browsing vehicles, viewing vehicle details, and creating rental bookings. It includes a Spring Boot service for AI-assisted vehicle analysis and car recommendations.
 
-## 🚀 Key Features
+## Project structure
 
-- **Elite Fleet**: Handpicked collection of luxury SUVs, sedans, and performance vehicles.
-- **Rental Options**:
-  - **Self-Drive**: Empowering users to take control of their journey.
-  - **Chauffeur-Driven**: Premium service with professional drivers for ultimate comfort.
-- **Service Network**: Collaborations with unique, specialized providers:
-  - **Himalayan Drives**: Off-road specialists.
-  - **Vajra Fleet**: Urban luxury experts.
-  - **Zenith Car Rentals**: Eco-friendly and family-focused.
-  - **Durbar Car Services**: VIP and executive transport.
-- **Smart AI Assistant**: A voice-enabled AI that helps users find the perfect car through natural language.
-  - Handles greetings and common project-related questions.
-  - Quick-action buttons for budget and luxury filtering.
-- **Location Tracking**: Real-time vehicle location monitoring with interactive map views in car details.
-- **AI Vehicle Analysis**: Automated scratch and damage detection using vision-capable AI models (Ollama + LangChain4j).
-- **In-Browser Camera Access**: Seamless photo capture for profile settings and vehicle inspections.
-- **Robust Profile Images**: Advanced multi-layer fallback system (Embedded SVG + CDN) to ensure a glitch-free user interface.
+- `frontend/` — React 18, Vite, Tailwind CSS, React Router, Framer Motion, and Lucide icons.
+- `backend/` — Java 17 and Spring Boot 3 REST service, with LangChain4j and Ollama integration.
+- `database/cars.json` — local sample vehicle catalogue used by the frontend and recommendation service.
 
-## 🛠️ Tech Stack
+## Requirements
 
-### Frontend
-- **Framework**: React 18
-- **Styling**: Tailwind CSS
-- **Animations**: Framer Motion
-- **Icons**: Lucide React
-- **Build Tool**: Vite
+- Node.js 18 or newer and npm
+- Java 17 or newer
+- Maven 3.8 or newer
+- Ollama only for AI image-analysis requests; install and pull a vision-capable model before using that feature.
 
-### Backend
-- **Framework**: Spring Boot 3
-- **AI Orchestration**: LangChain4j
-- **AI Model**: Ollama (Running llama4-maverick)
+## Run the frontend
 
-### Database
-- **Storage**: Local JSON-based flat file system for high performance and portability.
+From the repository root:
 
-## 🏁 Getting Started
-
-### Prerequisites
-- Node.js (v18+)
-- Java 17+
-- Maven
-- Ollama (running `llama4-maverick`)
-
-### Running the Frontend
 ```bash
 cd frontend
-npm install
+npm ci
 npm run dev
 ```
 
-### Running the Backend
+The Vite development server prints its local URL in the terminal.
+
+## Run the backend
+
+From the repository root:
+
 ```bash
 cd backend
 mvn spring-boot:run
 ```
 
+The Spring Boot service listens on port 8080 by default.
+
+## Build and test
+
+Frontend:
+
+```bash
+cd frontend
+npm ci
+npm run build
+npm run lint
+```
+
+Backend:
+
+```bash
+cd backend
+mvn clean test
+```
+
+## API endpoints
+
+- `GET /api/recommendations` — returns up to four available cars from the JSON catalogue.
+- `POST /api/ai/analyze` — sends an image reference and a user question to the configured Ollama model.
+
+## Important limitations
+
+- The current car catalogue is a JSON file, not a production database.
+- Booking and payment screens currently contain client-side demonstration behavior. They do not create a verified server-side reservation or confirm a real payment.
+- The current frontend authentication is a local demonstration and is not secure production authentication. Do not use it to protect real customer accounts or administrative operations.
+- The vehicle analysis endpoint expects a valid image reference supported by the configured LangChain4j/Ollama model. A local Ollama service and a compatible vision model must be available for image analysis.
+
+## Configuration and security
+
+Do not commit API keys, passwords, private credentials, or production secrets. Put environment-specific configuration in environment variables or an untracked local configuration file.
+
 ---
-*Vroommandu - Elevate Your Journey.*
-=======
-# Vroommandu
-Modern Nepali Car Rental web
->>>>>>> 39883db33ce5f91b86c78d340d90f3dd0e27eda0
+
+*Vroommandu — Elevate Your Journey.*
